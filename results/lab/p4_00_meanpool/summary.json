@@ -1,0 +1,19 @@
+{
+  "name": "p4_00_meanpool",
+  "hypothesis": "대조군: 패치 토큰 평균 + 선형 헤드를 경사하강으로 학습 → p2_00(로지스틱 회귀)과 비슷",
+  "params": 770,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8337060330771021,
+  "acc_ci": 0.03971004197753984,
+  "auc": 0.9299956787611109,
+  "auc_ci": 0.03403319212839357,
+  "f1": 0.844437733287043,
+  "bad2good_per_seed": 26.0,
+  "colony_acc": 0.8424242424242424,
+  "minutes": 0.7452797134717305,
+  "config": "lab_p4.py",
+  "band_auto_rate": 0.8773234200743495,
+  "band_auto_acc": 0.867231638418079,
+  "band_bad2good_per_seed": 18.0
+}

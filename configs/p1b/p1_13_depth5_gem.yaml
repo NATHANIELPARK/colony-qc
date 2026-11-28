@@ -1,0 +1,4 @@
+name: p1_13_depth5_gem
+hypothesis: "GeM 풀링은 국소적 이상 신호를 평균 풀링보다 덜 희석해 불량 통과가 줄어든다"
+rationale: "오답 분석: 98번 등 bad 콜로니의 이상은 시야 일부(가장자리 패치)에만 존재 → 전역 평균(GAP)은 이를 희석. GeM은 평균~최대 사이를 학습 (Radenović et al., 2018)"
+model: {type: cnn, depth: 5, width: 32, kernel: 3, head_pool: gem}

@@ -1,0 +1,19 @@
+{
+  "name": "p2_03_ft_last4",
+  "hypothesis": "4개 블록까지 풀면 2개와 비슷하거나, 표본 55개에서는 과적합으로 하락",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8226182156999767,
+  "acc_ci": 0.03619306519989612,
+  "auc": 0.9215598416215699,
+  "auc_ci": 0.02939229014524923,
+  "f1": 0.8281737022927608,
+  "bad2good_per_seed": 26.0,
+  "colony_acc": 0.8121212121212121,
+  "minutes": 3.284926716486613,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.9442379182156134,
+  "band_auto_acc": 0.8385826771653543,
+  "band_bad2good_per_seed": 22.333333333333332
+}

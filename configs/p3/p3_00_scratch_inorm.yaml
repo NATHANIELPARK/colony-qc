@@ -1,0 +1,6 @@
+name: p3_00_scratch_inorm
+hypothesis: "대조군: 처음부터 학습(p1_17 구조) + 이미지별 표준화 → p1_17(0.762)과 비슷"
+rationale: "사전학습 실험은 입력을 이미지별로 표준화함(NIST와 H9의 밝기 차이 제거) → 표준화 방식만 바꾼 통제 조건"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0]}

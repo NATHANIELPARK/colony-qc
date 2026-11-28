@@ -1,0 +1,16 @@
+{
+  "name": "p1_31_res_preln_gelu",
+  "hypothesis": "Pre-LN + GELU(ConvNeXt·Transformer 조합)는 Pre-LN + ReLU(p1_30)와 차이 없음",
+  "params": 1618002,
+  "receptive_field_px": 282,
+  "runs": 15,
+  "acc": 0.5256696948520848,
+  "acc_ci": 0.05681684178409644,
+  "auc": 0.6592237095323515,
+  "auc_ci": 0.10073046821350083,
+  "f1": 0.3477909466638572,
+  "bad2good_per_seed": 27.666666666666668,
+  "colony_acc": 0.43636363636363634,
+  "minutes": 4.441136542956034,
+  "config": "configs/p1d/p1_31_res_preln_gelu.yaml"
+}

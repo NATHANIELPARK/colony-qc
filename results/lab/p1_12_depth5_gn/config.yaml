@@ -1,0 +1,40 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_12_depth5_gn
+hypothesis: GroupNorm은 배치 16에서 BatchNorm보다 안정적 → fold 간 편차 감소, 평균 개선
+rationale: BN은 배치 통계에 의존해 작은 배치에서 불안정, GN은 배치 크기와 무관 (Wu & He, 2018)
+model:
+  type: cnn
+  depth: 5
+  width: 32
+  kernel: 3
+  norm: gn

@@ -1,0 +1,41 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_13_depth5_gem
+hypothesis: GeM 풀링은 국소적 이상 신호를 평균 풀링보다 덜 희석해 불량 통과가 줄어든다
+rationale: '오답 분석: 98번 등 bad 콜로니의 이상은 시야 일부(가장자리 패치)에만 존재 → 전역 평균(GAP)은 이를 희석. GeM은
+  평균~최대 사이를 학습 (Radenović et al., 2018)'
+model:
+  type: cnn
+  depth: 5
+  width: 32
+  kernel: 3
+  head_pool: gem

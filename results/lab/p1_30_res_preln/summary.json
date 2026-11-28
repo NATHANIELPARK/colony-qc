@@ -1,0 +1,16 @@
+{
+  "name": "p1_30_res_preln",
+  "hypothesis": "Pre-LN(LayerNorm을 블록 앞에, 사용자 제안)은 잔차 구조에서는 안정적으로 학습되지만, 이 데이터에서는 BN 기반 pre-activation(p1_29)보다 낮다",
+  "params": 1618002,
+  "receptive_field_px": 282,
+  "runs": 15,
+  "acc": 0.5355462380619613,
+  "acc_ci": 0.05662262905910373,
+  "auc": 0.6485932106302478,
+  "auc_ci": 0.11234254561022083,
+  "f1": 0.3489709453306164,
+  "bad2good_per_seed": 25.333333333333332,
+  "colony_acc": 0.46060606060606063,
+  "minutes": 4.76487801472346,
+  "config": "configs/p1d/p1_30_res_preln.yaml"
+}

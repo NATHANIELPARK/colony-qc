@@ -1,0 +1,6 @@
+name: p1e_07_noweight
+hypothesis: "bad 가중치를 빼면 AUC는 같고 불량 통과만 늘어난다 (가중치 = 기준선 이동)"
+rationale: "P2: 고정 특징에서 bad 가중치는 AUC 변화 0.000, 기준선만 이동 → 처음부터 학습에서도 같은지"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [1.0, 1.0]}

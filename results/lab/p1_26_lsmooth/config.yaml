@@ -1,0 +1,40 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.1
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_26_lsmooth
+hypothesis: label smoothing 0.1은 과신을 줄여 판정 보류 구간이 더 의미 있어지고 AUC는 유지
+rationale: 라벨이 콜로니 단위라 일부 시야는 실제로 애매(연구자 판독 98E) → 확신 100% 학습은 부적절 (Müller et al.,
+  2019)
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

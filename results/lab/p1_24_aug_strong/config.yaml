@@ -1,0 +1,39 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.3
+  contrast: 0.3
+  noise: 0.02
+  random_crop: 0.3
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_24_aug_strong
+hypothesis: 무작위 크롭(면적 70~100%)·노이즈·더 강한 밝기·대비 변화를 더하면 접시 간 촬영 차이에 강해져 fold 3·4 개선
+rationale: '오답 분석: 오답이 접시 단위로 몰림 + 형태 수치 분석: 세포주·조건 간 일반화 실패 → 조명·위치 변화에 대한 불변성 필요'
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

@@ -1,0 +1,40 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_14_depth5_gmp
+hypothesis: 최대 풀링은 국소 이상을 가장 강하게 반영하지만 노이즈(빛 번짐·이물)에도 민감해 GeM보다 불안정
+rationale: 'p1_13과 대조: 평균(GAP) – 학습형(GeM) – 최대(GMP) 스펙트럼 비교'
+model:
+  type: cnn
+  depth: 5
+  width: 32
+  kernel: 3
+  head_pool: gmp

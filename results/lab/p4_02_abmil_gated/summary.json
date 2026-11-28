@@ -1,0 +1,19 @@
+{
+  "name": "p4_02_abmil_gated",
+  "hypothesis": "게이트 어텐션은 기본 어텐션(p4_01)과 차이 없음",
+  "params": 99459,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8113207547169811,
+  "acc_ci": 0.04305215645727932,
+  "auc": 0.8855791213815906,
+  "auc_ci": 0.04394523675562692,
+  "f1": 0.8215415390838877,
+  "bad2good_per_seed": 28.666666666666668,
+  "colony_acc": 0.8484848484848485,
+  "minutes": 0.8056784113248189,
+  "config": "lab_p4.py",
+  "band_auto_rate": 0.966542750929368,
+  "band_auto_acc": 0.8217948717948718,
+  "band_bad2good_per_seed": 26.0
+}

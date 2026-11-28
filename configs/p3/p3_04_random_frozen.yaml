@@ -1,0 +1,7 @@
+name: p3_04_random_frozen
+hypothesis: "대조군: 무작위 초기화 특징을 고정하면 선형 분류 성능은 낮다 (p3_03과의 차이 = 사전학습이 만든 특징의 가치)"
+rationale: "무작위 CNN 특징도 어느 정도 성능을 낼 수 있어, 고정 평가에는 무작위 기준선이 필요"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+pretrain: {freeze: true}
+train: {class_weight: [1.0, 1.0]}

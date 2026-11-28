@@ -1,0 +1,45 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: models/p3a_simclr_step15000.pt
+  freeze: true
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p3_03_simclr_frozen
+hypothesis: 사전학습 특징을 고정하고 선형 분류기만 학습해도 처음부터 학습(p3_00) 이상 — 단 DINOv2 고정(0.842)에는 못
+  미침
+rationale: '선형 평가는 특징 품질의 직접 측정 (SimCLR 표준 프로토콜) / P2·P4: 이 데이터에서는 고정 + 선형이 가장 견고하고
+  과신이 적음'
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

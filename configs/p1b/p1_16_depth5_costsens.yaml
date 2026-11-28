@@ -1,0 +1,5 @@
+name: p1_16_depth5_costsens
+hypothesis: "bad 클래스 손실 가중치를 2배로 하면 불량 통과(bad→good)가 줄고, 정확도 손실은 작다"
+rationale: "QC에서 불량 통과가 정상 폐기보다 위험 (모든 실험에서 오답의 약 70%가 불량 통과) → 비용 민감 학습"
+model: {type: cnn, depth: 5, width: 32, kernel: 3}
+train: {class_weight: [2.0, 1.0]}

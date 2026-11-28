@@ -1,0 +1,5 @@
+name: p1_27_plain10
+hypothesis: "대조군: 잔차 연결 없이 conv 층만 2배(스테이지당 3x3 conv 2개)로 늘리면 기준(p1_17)과 비슷하거나 학습이 어려워져 하락"
+rationale: "잔차 실험의 통제 조건 — 층 수·파라미터·수용 영역이 잔차 모델과 같아야 skip의 효과만 분리됨"
+model: {type: resnet, depth: 5, width: 16, variant: plain, norm: bn}
+train: {class_weight: [2.0, 1.0]}

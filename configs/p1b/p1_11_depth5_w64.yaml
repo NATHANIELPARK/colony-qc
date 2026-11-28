@@ -1,0 +1,4 @@
+name: p1_11_depth5_w64
+hypothesis: "너비 2배(파라미터 약 4배, 98만→391만)는 이득 없거나 과적합으로 하락"
+rationale: "편향-분산 트레이드오프, 1차에서 depth6(157만) 정체"
+model: {type: cnn, depth: 5, width: 64, max_width: 512, kernel: 3}

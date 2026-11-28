@@ -1,0 +1,43 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: null
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1e_05_depth4
+hypothesis: 새 기준에서도 4블록은 5블록보다 낮다 (수용 영역 결론 유지)
+rationale: P1 1차 핵심 결론(수용 영역 30~60µm)의 재검증
+model:
+  type: cnn
+  depth: 4
+  width: 16
+  kernel: 3

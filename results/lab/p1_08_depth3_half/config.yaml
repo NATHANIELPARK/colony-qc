@@ -1,0 +1,41 @@
+data:
+  size:
+  - 144
+  - 216
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_08_depth3_half
+hypothesis: 깊이 3블록 그대로, 입력 해상도만 절반(144x216)으로 → 수용 영역(µm)은 2배, 파라미터는 동일. 성능이 오르면 1차
+  개선의 원인은 '모델 용량'이 아니라 '보는 범위'
+rationale: '1차 결과: 깊이 2→3→4→5에서 AUC 상승, 6에서 정체. 그러나 깊이를 늘리면 파라미터도 함께 늘어(9만→98만) 원인이
+  섞임 → 수용 영역만 바꾸는 통제 실험'
+model:
+  type: cnn
+  depth: 3
+  width: 32
+  kernel: 3

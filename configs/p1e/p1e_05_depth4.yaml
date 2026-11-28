@@ -1,0 +1,6 @@
+name: p1e_05_depth4
+hypothesis: "새 기준에서도 4블록은 5블록보다 낮다 (수용 영역 결론 유지)"
+rationale: "P1 1차 핵심 결론(수용 영역 30~60µm)의 재검증"
+data: {norm: image}
+model: {type: cnn, depth: 4, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0]}

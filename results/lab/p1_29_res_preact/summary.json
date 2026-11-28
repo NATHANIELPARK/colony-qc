@@ -1,0 +1,16 @@
+{
+  "name": "p1_29_res_preact",
+  "hypothesis": "정규화·활성화를 conv 앞으로 옮기면(pre-activation) skip 경로가 완전한 항등이 되어 post(p1_28)보다 같거나 약간 개선",
+  "params": 1618002,
+  "receptive_field_px": 282,
+  "runs": 15,
+  "acc": 0.7077335196832053,
+  "acc_ci": 0.04663385977131092,
+  "auc": 0.7682936633553918,
+  "auc_ci": 0.0681830295402868,
+  "f1": 0.6741951519409664,
+  "bad2good_per_seed": 30.333333333333332,
+  "colony_acc": 0.6303030303030303,
+  "minutes": 3.3616254528363547,
+  "config": "configs/p1d/p1_29_res_preact.yaml"
+}

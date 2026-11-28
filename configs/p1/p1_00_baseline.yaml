@@ -1,0 +1,4 @@
+name: p1_00_baseline
+hypothesis: "기준 모델. 실험 1에서 직접 만든 SmallCNN 구조(3블록, 3x3, BN, MaxPool, GAP)를 처음부터 학습"
+rationale: "이후 모든 P1 실험의 비교 기준. 수용 영역 약 22px(입력) ≈ 세포 1개 크기"
+model: {type: cnn, depth: 3, width: 32, kernel: 3, norm: bn, act: relu, down: max, head_pool: gap, dropout: 0.0}

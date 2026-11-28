@@ -1,0 +1,44 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_00_baseline
+hypothesis: 기준 모델. 실험 1에서 직접 만든 SmallCNN 구조(3블록, 3x3, BN, MaxPool, GAP)를 처음부터 학습
+rationale: 이후 모든 P1 실험의 비교 기준. 수용 영역 약 22px(입력) ≈ 세포 1개 크기
+model:
+  type: cnn
+  depth: 3
+  width: 32
+  kernel: 3
+  norm: bn
+  act: relu
+  down: max
+  head_pool: gap
+  dropout: 0.0

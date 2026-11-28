@@ -1,0 +1,41 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_17_base2
+hypothesis: 'P1 1·2차에서 확인된 설정을 합친 새 기준: 5블록, 너비 16(파라미터 39만), BN, GAP, bad 손실 가중치
+  2배'
+rationale: 너비 16/32/64 차이 없음(용량은 병목 아님) → 가장 작은 16 채택 / 비용 민감 학습이 정확도 손실 없이 불량 통과
+  35% 감소
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

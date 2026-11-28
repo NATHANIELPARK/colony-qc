@@ -1,0 +1,16 @@
+{
+  "name": "p1e_06_depth3",
+  "hypothesis": "새 기준에서도 3블록(수용 영역 15µm)은 5블록보다 크게 낮다",
+  "params": 23538,
+  "receptive_field_px": 22,
+  "runs": 15,
+  "acc": 0.7346843699044957,
+  "acc_ci": 0.0548076344657841,
+  "auc": 0.8449406332122382,
+  "auc_ci": 0.05574282375009093,
+  "f1": 0.7009199559897114,
+  "bad2good_per_seed": 22.0,
+  "colony_acc": 0.6,
+  "minutes": 6.513172785441081,
+  "config": "configs/p1e/p1e_06_depth3.yaml"
+}

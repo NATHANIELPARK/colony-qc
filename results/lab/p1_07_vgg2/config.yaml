@@ -1,0 +1,40 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_07_vgg2
+hypothesis: 블록당 conv 2개(VGG식, 4블록)는 같은 다운샘플 횟수에서 비선형이 2배 → p1_02(4블록, conv 1개)보다 개선
+rationale: 'VGG식 쌓기: 3x3 두 번 = 5x5 수용 영역 + 비선형 추가 (Simonyan & Zisserman, 2015)'
+model:
+  type: cnn
+  depth: 4
+  width: 32
+  kernel: 3
+  convs_per_block: 2

@@ -1,0 +1,4 @@
+name: p1_07_vgg2
+hypothesis: "블록당 conv 2개(VGG식, 4블록)는 같은 다운샘플 횟수에서 비선형이 2배 → p1_02(4블록, conv 1개)보다 개선"
+rationale: "VGG식 쌓기: 3x3 두 번 = 5x5 수용 영역 + 비선형 추가 (Simonyan & Zisserman, 2015)"
+model: {type: cnn, depth: 4, width: 32, kernel: 3, convs_per_block: 2}

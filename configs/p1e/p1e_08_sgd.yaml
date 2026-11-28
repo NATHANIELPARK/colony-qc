@@ -1,0 +1,6 @@
+name: p1e_08_sgd
+hypothesis: "SGD(lr 0.05)는 이미지별 표준화 기준에서도 AdamW보다 나쁘다 — 단 fold 표준화 때(−0.158)보다 격차는 줄어든다"
+rationale: "P1 3차 SGD 실패에서 AUC는 높은데 Acc 0.50인 fold 존재 → 표준화 문제와 얽혔을 가능성"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0], optimizer: sgd, lr: 0.05, weight_decay: 5.0e-4}

@@ -1,0 +1,4 @@
+name: p1_01_depth2
+hypothesis: "깊이를 2블록으로 줄이면(수용 영역 약 10px) 세포 내부 질감만 보게 되어 성능이 떨어진다"
+rationale: "연구자 기준 2(세포 간 접착)는 세포 여러 개에 걸친 패턴 → 세포 1개보다 작은 수용 영역으로는 판단 불가"
+model: {type: cnn, depth: 2, width: 32, kernel: 3}

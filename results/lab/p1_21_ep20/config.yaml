@@ -1,0 +1,39 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 20
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_21_ep20
+hypothesis: 20 epoch로 줄여도 성능 차이 없음 (실험 A에서 epoch 5~50 차이 없었음)
+rationale: '실험 A epoch 실험: 표준편차보다 작은 차이 → 처음부터 학습한 CNN에서도 같은지 확인'
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

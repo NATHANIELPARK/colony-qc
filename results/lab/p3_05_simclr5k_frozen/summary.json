@@ -1,0 +1,16 @@
+{
+  "name": "p3_05_simclr5k_frozen",
+  "hypothesis": "사전학습을 5,000 step만 한 특징은 15,000 step(p3_03)보다 낮다 → 사전학습을 더 길게(또는 데이터를 더 많이) 하면 더 오를 여지",
+  "params": 393330,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.7632191940368042,
+  "acc_ci": 0.04303278540727404,
+  "auc": 0.8797009803182642,
+  "auc_ci": 0.04049341077829243,
+  "f1": 0.7524638967401913,
+  "bad2good_per_seed": 28.0,
+  "colony_acc": 0.6848484848484849,
+  "minutes": 1.2096527576446534,
+  "config": "configs/p3/p3_05_simclr5k_frozen.yaml"
+}

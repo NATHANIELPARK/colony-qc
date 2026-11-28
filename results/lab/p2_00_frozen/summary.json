@@ -1,0 +1,19 @@
+{
+  "name": "p2_00_frozen",
+  "hypothesis": "기준: DINOv2 ViT-S 고정 특징 + 로지스틱 회귀 (실험 D)를 새 프로토콜(5-fold × seed 3)로 재측정",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8423713021197298,
+  "acc_ci": 0.03961073111895615,
+  "auc": 0.9367031459624051,
+  "auc_ci": 0.030110335549362023,
+  "f1": 0.8530065728795739,
+  "bad2good_per_seed": 26.333333333333332,
+  "colony_acc": 0.8848484848484848,
+  "minutes": 0.22558773756027223,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.7100371747211895,
+  "band_auto_acc": 0.9179755671902269,
+  "band_bad2good_per_seed": 11.0
+}

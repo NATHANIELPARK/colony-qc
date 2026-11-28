@@ -1,0 +1,5 @@
+name: p1_20_lr3e-3
+hypothesis: "학습률 3e-3은 BN이 있어 안정적으로 학습되며, 더 평평한 최소점으로 가 일반화가 약간 개선"
+rationale: "큰 학습률의 암묵적 규제 효과 (Smith & Le, 2018 등 학습률·배치 크기와 일반화 관계)"
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0], lr: 3.0e-3}

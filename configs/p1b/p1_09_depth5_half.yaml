@@ -1,0 +1,5 @@
+name: p1_09_depth5_half
+hypothesis: "5블록 + 절반 해상도(수용 영역 ≈ 126 µm)는 5블록 원해상도(63 µm)보다 나쁘다 — 세포 간 접착 같은 미세 구조가 해상도 감소로 사라짐"
+rationale: "연구자 판독(98C tight junction, 98D 세포 내 점)은 미세 구조 / 1차에서 수용 영역 190px(depth6)은 이득 없음"
+data: {size: [144, 216]}
+model: {type: cnn, depth: 5, width: 32, kernel: 3}

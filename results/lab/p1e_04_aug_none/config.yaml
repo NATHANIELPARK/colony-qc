@@ -1,0 +1,43 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: null
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: false
+  vflip: false
+  brightness: 0.0
+  contrast: 0.0
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1e_04_aug_none
+hypothesis: 이미지별 표준화가 밝기·대비 차이를 이미 제거하므로, 증강을 꺼도 fold 표준화 때(−0.063)보다 덜 나빠진다
+rationale: 밝기·대비 증강의 역할을 표준화가 대신하는지 확인 (뒤집기의 기여는 남음)
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

@@ -1,0 +1,5 @@
+name: p1_22_ep80
+hypothesis: "처음부터 학습하는 CNN은 사전학습 모델보다 수렴이 느려 80 epoch에서 개선"
+rationale: "사전학습 없이 무작위 초기화 → 더 긴 학습 필요 가능성"
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0], epochs: 80}

@@ -1,0 +1,19 @@
+{
+  "name": "p2_01_frozen_cost",
+  "hypothesis": "고정 특징에서도 bad 가중치 2배는 정확도 손실 없이 불량 통과를 줄인다",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8128115536920569,
+  "acc_ci": 0.03615187143539811,
+  "auc": 0.9365397177125572,
+  "auc_ci": 0.030029410812208557,
+  "f1": 0.7964052612700445,
+  "bad2good_per_seed": 14.666666666666666,
+  "colony_acc": 0.7757575757575758,
+  "minutes": 0.12296848297119141,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.7323420074349443,
+  "band_auto_acc": 0.883248730964467,
+  "band_bad2good_per_seed": 7.666666666666667
+}

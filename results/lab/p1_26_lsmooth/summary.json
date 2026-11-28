@@ -1,0 +1,16 @@
+{
+  "name": "p1_26_lsmooth",
+  "hypothesis": "label smoothing 0.1은 과신을 줄여 판정 보류 구간이 더 의미 있어지고 AUC는 유지",
+  "params": 393330,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.754530631260191,
+  "acc_ci": 0.04307807927022039,
+  "auc": 0.8382875583492868,
+  "auc_ci": 0.049823110737069416,
+  "f1": 0.7257380694851475,
+  "bad2good_per_seed": 21.0,
+  "colony_acc": 0.6303030303030303,
+  "minutes": 3.835080842177073,
+  "config": "configs/p1c/p1_26_lsmooth.yaml"
+}

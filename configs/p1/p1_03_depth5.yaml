@@ -1,0 +1,4 @@
+name: p1_03_depth5
+hypothesis: "5블록(수용 영역 약 94px ≈ 60µm)은 콜로니 경계의 굴곡까지 한 번에 본다 → 추가 개선"
+rationale: "연구자 기준 1(경계 매끈함)은 수십 µm 규모의 윤곽 패턴"
+model: {type: cnn, depth: 5, width: 32, kernel: 3}

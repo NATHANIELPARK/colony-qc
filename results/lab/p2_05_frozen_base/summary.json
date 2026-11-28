@@ -1,0 +1,19 @@
+{
+  "name": "p2_05_frozen_base",
+  "hypothesis": "더 큰 백본(ViT-B, 8,600만)의 고정 특징은 ViT-S보다 좋다",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8189843931982298,
+  "acc_ci": 0.04215758673727166,
+  "auc": 0.9102273926348,
+  "auc_ci": 0.04120963812170866,
+  "f1": 0.832135414951863,
+  "bad2good_per_seed": 31.333333333333332,
+  "colony_acc": 0.8060606060606061,
+  "minutes": 0.33787933985392254,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.6939281288723668,
+  "band_auto_acc": 0.8875,
+  "band_bad2good_per_seed": 13.666666666666666
+}

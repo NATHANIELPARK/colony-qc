@@ -1,0 +1,16 @@
+{
+  "name": "p1_12_depth5_gn",
+  "hypothesis": "GroupNorm은 배치 16에서 BatchNorm보다 안정적 → fold 간 편차 감소, 평균 개선",
+  "params": 979170,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.6925925925925924,
+  "acc_ci": 0.07419895696699581,
+  "auc": 0.6999397036434074,
+  "auc_ci": 0.0857535536979161,
+  "f1": 0.7019112521977935,
+  "bad2good_per_seed": 41.666666666666664,
+  "colony_acc": 0.5636363636363636,
+  "minutes": 4.7432622392972315,
+  "config": "configs/p1b/p1_12_depth5_gn.yaml"
+}

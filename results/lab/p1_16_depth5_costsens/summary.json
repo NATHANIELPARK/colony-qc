@@ -1,0 +1,16 @@
+{
+  "name": "p1_16_depth5_costsens",
+  "hypothesis": "bad 클래스 손실 가중치를 2배로 하면 불량 통과(bad→good)가 줄고, 정확도 손실은 작다",
+  "params": 979170,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.7482879105520616,
+  "acc_ci": 0.05534101068397633,
+  "auc": 0.837625680218273,
+  "auc_ci": 0.05022078705204969,
+  "f1": 0.7258553077349927,
+  "bad2good_per_seed": 23.666666666666668,
+  "colony_acc": 0.6242424242424243,
+  "minutes": 3.088093558947245,
+  "config": "configs/p1b/p1_16_depth5_costsens.yaml"
+}

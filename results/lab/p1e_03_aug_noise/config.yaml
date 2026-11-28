@@ -1,0 +1,43 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: null
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.02
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1e_03_aug_noise
+hypothesis: 노이즈 증강(σ 0.02)만 추가하면 평가 때 없는 노이즈 때문에 약간 해롭다
+rationale: 강한 증강 실패의 원인 후보 분리 — 학습·평가 입력 분포 불일치
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

@@ -1,0 +1,6 @@
+name: p1_25_hires_d6
+hypothesis: "입력 1.5배(432x648) + 6블록(수용 영역 약 85 µm)은 해상도와 넓은 시야를 함께 확보해 개선"
+rationale: "2차: 해상도를 낮춰 수용 영역을 넓히면 불량 통과 증가(p1_09) → 해상도 유지가 중요 / 연구자 판독: 판정 근거가 미세 구조(tight junction, 세포 내 점)"
+data: {size: [432, 648]}
+model: {type: cnn, depth: 6, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0]}

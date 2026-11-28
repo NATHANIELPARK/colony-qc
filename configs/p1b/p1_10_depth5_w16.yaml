@@ -1,0 +1,4 @@
+name: p1_10_depth5_w16
+hypothesis: "5블록에서 너비 절반(파라미터 약 0.4배, 98만→39만)이어도 성능이 거의 같다 → 이 문제의 병목은 용량이 아니라 수용 영역"
+rationale: "독립 표본 55개에서 98만 파라미터는 과잉일 가능성 / p1_08과 함께 용량 vs 수용 영역 분리"
+model: {type: cnn, depth: 5, width: 16, kernel: 3}

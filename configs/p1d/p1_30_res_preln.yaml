@@ -1,0 +1,5 @@
+name: p1_30_res_preln
+hypothesis: "Pre-LN(LayerNorm을 블록 앞에, 사용자 제안)은 잔차 구조에서는 안정적으로 학습되지만, 이 데이터에서는 BN 기반 pre-activation(p1_29)보다 낮다"
+rationale: "Pre-LN은 Transformer 학습을 안정화 (Xiong et al., 2020), CNN에서는 ConvNeXt가 LN 채택 (Liu et al., 2022). 그러나 p1_12에서 배치 통계를 쓰지 않는 GroupNorm이 BN보다 AUC −0.13 → 배치 통계의 규제 효과가 이 소규모 데이터에서 중요할 가능성"
+model: {type: resnet, depth: 5, width: 16, variant: pre, norm: ln}
+train: {class_weight: [2.0, 1.0]}

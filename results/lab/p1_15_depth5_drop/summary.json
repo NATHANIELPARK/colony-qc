@@ -1,0 +1,16 @@
+{
+  "name": "p1_15_depth5_drop",
+  "hypothesis": "분류기 앞 dropout 0.3 + weight decay 5e-4로 규제를 강화하면 과적합이 줄어 개선",
+  "params": 979170,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.7482180293501048,
+  "acc_ci": 0.048769128199725294,
+  "auc": 0.8173553013059187,
+  "auc_ci": 0.05416714629752836,
+  "f1": 0.7533256358385891,
+  "bad2good_per_seed": 36.0,
+  "colony_acc": 0.6606060606060606,
+  "minutes": 3.0885199705759683,
+  "config": "configs/p1b/p1_15_depth5_drop.yaml"
+}

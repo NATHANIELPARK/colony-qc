@@ -1,0 +1,44 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: models/p3a_simclr_step15000.pt
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p3_01_simclr_ft
+hypothesis: NIST iPSC 이미지로 SimCLR 사전학습 후 미세조정하면 처음부터 학습(p3_00)보다 유의하게 개선
+rationale: '같은 도메인의 라벨 없는 데이터로 자기지도 사전학습 → 소량 라벨 성능 향상 (Chen et al., 2020 SimCLR)
+  / P1~P4: 병목은 라벨 데이터 수'
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

@@ -1,0 +1,5 @@
+name: p1_18_sgd
+hypothesis: "SGD+Nesterov 모멘텀은 AdamW보다 일반화가 좋다 → 처음 보는 접시(fold 3·4)에서 개선"
+rationale: "적응형 옵티마이저가 SGD보다 일반화가 나쁠 수 있다는 보고 (Wilson et al., 2017)"
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0], optimizer: sgd, lr: 0.05, weight_decay: 5.0e-4}

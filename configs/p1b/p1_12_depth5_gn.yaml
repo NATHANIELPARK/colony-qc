@@ -1,0 +1,4 @@
+name: p1_12_depth5_gn
+hypothesis: "GroupNorm은 배치 16에서 BatchNorm보다 안정적 → fold 간 편차 감소, 평균 개선"
+rationale: "BN은 배치 통계에 의존해 작은 배치에서 불안정, GN은 배치 크기와 무관 (Wu & He, 2018)"
+model: {type: cnn, depth: 5, width: 32, kernel: 3, norm: gn}

@@ -1,0 +1,19 @@
+{
+  "name": "p2_04_ft_full",
+  "hypothesis": "전체 미세조정은 2,200만 파라미터를 표본 55개로 움직여 과적합 → 고정보다 나쁘다",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.8351968320521781,
+  "acc_ci": 0.03531918500346853,
+  "auc": 0.9274261746483969,
+  "auc_ci": 0.03298559637821861,
+  "f1": 0.8397930828992421,
+  "bad2good_per_seed": 24.0,
+  "colony_acc": 0.8242424242424242,
+  "minutes": 5.148309508959453,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.9491945477075588,
+  "band_auto_acc": 0.8446475195822454,
+  "band_bad2good_per_seed": 21.333333333333332
+}

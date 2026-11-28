@@ -1,0 +1,6 @@
+name: p1e_01_ep80
+hypothesis: "이미지별 표준화 기준에서도 80 epoch가 40 epoch(p3_00)보다 좋다"
+rationale: "P1 3차: 80 epoch가 수치상 최고였으나 유의하지 않았음(+0.026) → 새 기준에서 재검증"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0], epochs: 80}

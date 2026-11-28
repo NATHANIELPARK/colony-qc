@@ -1,0 +1,16 @@
+{
+  "name": "p3_01_simclr_ft",
+  "hypothesis": "NIST iPSC 이미지로 SimCLR 사전학습 후 미세조정하면 처음부터 학습(p3_00)보다 유의하게 개선",
+  "params": 393330,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.8140461215932914,
+  "acc_ci": 0.019295593502441446,
+  "auc": 0.9101959882824081,
+  "auc_ci": 0.025472706872159644,
+  "f1": 0.8180630785356401,
+  "bad2good_per_seed": 26.333333333333332,
+  "colony_acc": 0.787878787878788,
+  "minutes": 3.32832457224528,
+  "config": "configs/p3/p3_01_simclr_ft.yaml"
+}

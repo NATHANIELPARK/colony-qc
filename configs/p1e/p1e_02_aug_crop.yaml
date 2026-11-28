@@ -1,0 +1,7 @@
+name: p1e_02_aug_crop
+hypothesis: "무작위 크롭(면적 70~100%) 증강만 추가하면 이미지별 표준화 기준에서는 해롭지 않고 약간 개선"
+rationale: "P1 3차 강한 증강 실패(기준선 붕괴)는 fold 표준화와 얽혔을 가능성 → 증강 요소를 하나씩 분리"
+data: {norm: image}
+model: {type: cnn, depth: 5, width: 16, kernel: 3}
+train: {class_weight: [2.0, 1.0]}
+aug: {random_crop: 0.3}

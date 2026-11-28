@@ -1,0 +1,19 @@
+{
+  "name": "p2_06_frozen_inorm",
+  "hypothesis": "DINOv2 고정 특징도 입력을 이미지별로 표준화하면 개선 (접시마다 다른 밝기·대비 제거)",
+  "params": null,
+  "receptive_field_px": null,
+  "runs": 15,
+  "acc": 0.822664803167948,
+  "acc_ci": 0.03588795052864841,
+  "auc": 0.912107508403805,
+  "auc_ci": 0.03577628202252086,
+  "f1": 0.8314447727639116,
+  "bad2good_per_seed": 28.0,
+  "colony_acc": 0.8303030303030302,
+  "minutes": 0.1566067894299825,
+  "config": "lab_p2.py",
+  "band_auto_rate": 0.734820322180917,
+  "band_auto_acc": 0.8853288364249579,
+  "band_bad2good_per_seed": 15.333333333333334
+}

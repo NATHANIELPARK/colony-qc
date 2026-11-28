@@ -1,0 +1,39 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_03_depth5
+hypothesis: 5블록(수용 영역 약 94px ≈ 60µm)은 콜로니 경계의 굴곡까지 한 번에 본다 → 추가 개선
+rationale: 연구자 기준 1(경계 매끈함)은 수십 µm 규모의 윤곽 패턴
+model:
+  type: cnn
+  depth: 5
+  width: 32
+  kernel: 3

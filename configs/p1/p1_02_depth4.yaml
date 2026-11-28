@@ -1,0 +1,4 @@
+name: p1_02_depth4
+hypothesis: "4블록(수용 영역 약 46px ≈ 세포 2~3개)으로 늘리면 세포 간 접착 패턴을 보게 되어 성능이 오른다"
+rationale: "연구자 기준 2: 세포와 세포 사이 경계가 잘 붙어 있는지 / 형태 수치에서 '세포 사이 빈 공간'이 최강 지표(AUC 0.62)"
+model: {type: cnn, depth: 4, width: 32, kernel: 3}

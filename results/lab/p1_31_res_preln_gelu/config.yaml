@@ -1,0 +1,41 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_31_res_preln_gelu
+hypothesis: Pre-LN + GELU(ConvNeXt·Transformer 조합)는 Pre-LN + ReLU(p1_30)와 차이 없음
+rationale: LN과 GELU는 보통 함께 쓰임 — 활성화 함수 때문에 LN이 불리하게 평가되는 것을 배제
+model:
+  type: resnet
+  depth: 5
+  width: 16
+  variant: pre
+  norm: ln
+  act: gelu

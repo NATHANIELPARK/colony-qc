@@ -1,0 +1,4 @@
+name: p1_14_depth5_gmp
+hypothesis: "최대 풀링은 국소 이상을 가장 강하게 반영하지만 노이즈(빛 번짐·이물)에도 민감해 GeM보다 불안정"
+rationale: "p1_13과 대조: 평균(GAP) – 학습형(GeM) – 최대(GMP) 스펙트럼 비교"
+model: {type: cnn, depth: 5, width: 32, kernel: 3, head_pool: gmp}

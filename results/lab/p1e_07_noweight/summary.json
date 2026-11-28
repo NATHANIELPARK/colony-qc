@@ -1,0 +1,16 @@
+{
+  "name": "p1e_07_noweight",
+  "hypothesis": "bad 가중치를 빼면 AUC는 같고 불량 통과만 늘어난다 (가중치 = 기준선 이동)",
+  "params": 393330,
+  "receptive_field_px": 94,
+  "runs": 15,
+  "acc": 0.822664803167948,
+  "acc_ci": 0.030489084809560755,
+  "auc": 0.9114325660621958,
+  "auc_ci": 0.029874621827454182,
+  "f1": 0.8318308659268978,
+  "bad2good_per_seed": 28.0,
+  "colony_acc": 0.806060606060606,
+  "minutes": 5.884497721989949,
+  "config": "configs/p1e/p1e_07_noweight.yaml"
+}

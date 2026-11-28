@@ -1,0 +1,43 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: null
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1e_07_noweight
+hypothesis: bad 가중치를 빼면 AUC는 같고 불량 통과만 늘어난다 (가중치 = 기준선 이동)
+rationale: 'P2: 고정 특징에서 bad 가중치는 AUC 변화 0.000, 기준선만 이동 → 처음부터 학습에서도 같은지'
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

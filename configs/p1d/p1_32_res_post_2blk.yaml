@@ -1,0 +1,5 @@
+name: p1_32_res_post_2blk
+hypothesis: "잔차 블록을 스테이지당 2개(21층)로 늘려도 이득 없음 — 용량·수용 영역은 이미 충분"
+rationale: "P1 2차: 용량은 병목 아님, 1차: 수용 영역 63µm 이상 이득 없음. 잔차 연결이 있으면 깊어져도 최소한 나빠지지는 않는지 확인"
+model: {type: resnet, depth: 5, width: 16, variant: post, norm: bn, blocks_per_stage: 2}
+train: {class_weight: [2.0, 1.0]}

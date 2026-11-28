@@ -1,0 +1,39 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 1.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_04_depth6
+hypothesis: 6블록(수용 영역 약 190px)은 이득 없이 파라미터만 늘어 과적합 → 5블록 대비 정체 또는 하락
+rationale: 독립 표본 55개 콜로니 — 용량 증가의 한계 확인 (편향-분산 트레이드오프)
+model:
+  type: cnn
+  depth: 6
+  width: 32
+  kernel: 3

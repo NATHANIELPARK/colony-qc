@@ -1,0 +1,16 @@
+{
+  "name": "p1_28_res_post",
+  "hypothesis": "잔차 연결(post-activation)을 넣으면 같은 층 수의 plain(p1_27)보다 최적화가 쉬워져 개선",
+  "params": 1617522,
+  "receptive_field_px": 282,
+  "runs": 15,
+  "acc": 0.7373398555788493,
+  "acc_ci": 0.02729750577829529,
+  "auc": 0.8247398463447848,
+  "auc_ci": 0.03937109856554587,
+  "f1": 0.7278597736669641,
+  "bad2good_per_seed": 32.666666666666664,
+  "colony_acc": 0.6848484848484849,
+  "minutes": 3.1626249114672342,
+  "config": "configs/p1d/p1_28_res_post.yaml"
+}

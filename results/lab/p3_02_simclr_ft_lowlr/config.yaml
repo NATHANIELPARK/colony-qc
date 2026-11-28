@@ -1,0 +1,44 @@
+data:
+  size:
+  - 288
+  - 432
+  norm: image
+pretrain:
+  init: models/p3a_simclr_step15000.pt
+  freeze: false
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.0003
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: true
+  vflip: true
+  brightness: 0.2
+  contrast: 0.2
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p3_02_simclr_ft_lowlr
+hypothesis: 사전학습 가중치는 낮은 학습률(3e-4)로 미세조정해야 덜 망가져 p3_01보다 좋다
+rationale: 미세조정에서 큰 학습률은 사전학습 특징을 훼손(catastrophic forgetting) — P1에서 처음부터 학습은 학습률에
+  둔감했으나 사전학습 모델은 다를 수 있음
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

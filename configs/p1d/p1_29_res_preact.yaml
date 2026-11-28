@@ -1,0 +1,5 @@
+name: p1_29_res_preact
+hypothesis: "정규화·활성화를 conv 앞으로 옮기면(pre-activation) skip 경로가 완전한 항등이 되어 post(p1_28)보다 같거나 약간 개선"
+rationale: "Identity Mappings in Deep Residual Networks (He et al., 2016b) — 단, 효과는 매우 깊은 망에서 주로 보고됨. 11층에서는 차이가 작을 것"
+model: {type: resnet, depth: 5, width: 16, variant: pre, norm: bn}
+train: {class_weight: [2.0, 1.0]}

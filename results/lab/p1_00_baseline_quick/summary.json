@@ -1,0 +1,16 @@
+{
+  "name": "p1_00_baseline_quick",
+  "hypothesis": "기준 모델. 실험 1에서 직접 만든 SmallCNN 구조(3블록, 3x3, BN, MaxPool, GAP)를 처음부터 학습",
+  "params": 93154,
+  "receptive_field_px": 22,
+  "runs": 1,
+  "acc": 0.8888888888888888,
+  "acc_ci": NaN,
+  "auc": 0.8463648834019204,
+  "auc_ci": NaN,
+  "f1": 0.875,
+  "bad2good_per_seed": 0.0,
+  "colony_acc": 0.7777777777777778,
+  "minutes": 0.07820833524068196,
+  "config": "configs/p1/p1_00_baseline.yaml"
+}

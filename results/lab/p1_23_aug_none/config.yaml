@@ -1,0 +1,39 @@
+data:
+  size:
+  - 288
+  - 432
+train:
+  epochs: 40
+  batch_size: 16
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  schedule: cosine
+  warmup_epochs: 2
+  class_weight:
+  - 2.0
+  - 1.0
+  label_smoothing: 0.0
+  amp: true
+aug:
+  hflip: false
+  vflip: false
+  brightness: 0.0
+  contrast: 0.0
+  noise: 0.0
+  random_crop: 0.0
+eval:
+  folds: 5
+  seeds:
+  - 0
+  - 1
+  - 2
+name: p1_23_aug_none
+hypothesis: 증강을 모두 끄면 과적합으로 성능이 크게 하락 → 증강의 기여도 측정
+rationale: 독립 표본 55개 — 증강이 유일한 데이터 다양성 공급원
+model:
+  type: cnn
+  depth: 5
+  width: 16
+  kernel: 3

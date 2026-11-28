@@ -1,0 +1,5 @@
+name: p1_28_res_post
+hypothesis: "잔차 연결(post-activation)을 넣으면 같은 층 수의 plain(p1_27)보다 최적화가 쉬워져 개선"
+rationale: "잔차 학습은 깊은 망의 최적화 난이도를 낮춤 (He et al., 2016a, ResNet)"
+model: {type: resnet, depth: 5, width: 16, variant: post, norm: bn}
+train: {class_weight: [2.0, 1.0]}
